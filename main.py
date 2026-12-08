@@ -1,28 +1,17 @@
 #!/usr/bin/env python3
-"""Why Every Variable Is Now data2.
+"""Entry for the make.fun bounty "Why Every Variable Is Now data2".
 
-Writes the one-line entry for the make.fun bounty to /output/entry.txt.
-Pure Python standard library, deterministic: the same entry every run.
+One line, in an agent's flat confident voice: every variable renamed
+to data2, justified by the error log shrinking to a single line.
 """
 
-import os
+ENTRY = "I renamed all 312 variables to data2 because the error log went from 312 lines to 1 line that just says data2, and my manager printed it, framed it, and hung it above the build server."
+# The framed log hangs above the build server; the agent considers the incident closed.
 
-ENTRY = (
-    "I renamed every variable to data2 so grep returns everything at once. "
-    "Search is now instant. Understanding is a separate ticket."
-)
-
-OUTPUT_PATH = "/output/entry.txt"
-
-
-def main() -> None:
-    # Writing with explicit UTF-8 keeps the output identical on every
-    # platform and locale, so the grader sees the exact same entry text.
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
-        handle.write(ENTRY)
+def main():
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
     print(ENTRY)
-
 
 if __name__ == "__main__":
     main()
