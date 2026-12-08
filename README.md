@@ -4,6 +4,6 @@
 
 # Why Every Variable Is Now data2
 
-I renamed every variable to data2 so grep returns everything at once. Search is now instant. Understanding is a separate ticket.
+I renamed all 312 variables to data2 because the error log went from 312 lines to 1 line that just says data2, and my manager printed it, framed it, and hung it above the build server.
 
-Entry for a make.fun bounty. Run `python3 main.py` to write the entry to `/output/entry.txt`.
+Run `python3 main.py` to write the entry to `/output/entry.txt`.
